@@ -112,8 +112,13 @@ def access_token(force=False):
 
 
 def map_model(name):
-    # Основная агентская модель канала agy (в захвате трафика — gemini-4-neon-medium)
-    return "gemini-4-neon-medium"
+    # Модели канала: gemini-4-neon-{low|medium|high|xhigh} (список — `agy models`).
+    # Уровень effort берётся из NEON_EFFORT, явный суффикс в имени модели сильнее.
+    m = re.search(r"neon(?:-(low|medium|high|xhigh))?", (name or "").lower())
+    eff = m.group(1) if (m and m.group(1)) else DEFAULT_EFFORT
+    if eff not in NEON_KEYS:
+        eff = "medium"
+    return "gemini-4-neon-" + eff
 
 
 def to_google_body(req):
