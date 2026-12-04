@@ -1,0 +1,15 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:18081",
+    "ANTHROPIC_AUTH_TOKEN": "neon-local",
+    "ANTHROPIC_MODEL": "gemini-4-neon",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "gemini-4-neon",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "gemini-4-neon",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "gemini-4-neon",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "gemini-4-neon",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "gemini-4-neon",
+    "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "1048576",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "CLAUDE_CODE_ENABLE_AWAY_SUMMARY": "0"
+  }
+}
